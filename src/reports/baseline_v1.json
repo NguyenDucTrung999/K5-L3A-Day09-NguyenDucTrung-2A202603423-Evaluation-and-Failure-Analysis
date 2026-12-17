@@ -1,9 +1,9 @@
 {
-  "run_id": "E-swarm-20261117-0917",
+  "run_id": "E-swarm-20261217-0f88",
   "shape": "swarm",
   "manifest": {
     "eval_set": "data/eval/eval_set_v1.jsonl",
-    "eval_set_sha": "0917dc471bb2",
+    "eval_set_sha": "0f88f5ad346f",
     "items": 14,
     "seeds": [
       11,
@@ -14,7 +14,7 @@
     ],
     "metric_spec_version": "1.0",
     "llm": "MockLLM",
-    "python": "3.14.4"
+    "python": "3.11.9"
   },
   "rows": [
     {
